@@ -1,0 +1,85 @@
+[
+  {
+    "id": "1",
+    "name": "Mountain Pose",
+    "description": [
+      "1. Stand with your feet together, big toes touching and heels slightly apart.",
+      "2. Ground down through all four corners of your feet.",
+      "3. Engage your thigh muscles and lift your kneecaps.",
+      "4. Keep your shoulders relaxed and arms at your sides, palms facing forward.",
+      "5. Lengthen through your spine and crown of your head toward the sky."
+    ],
+    "imagePath": "assets/images/mountain.jpg",
+    "audioPath": "assets/audio/mountain.mp3",
+    "duration": 30
+  },
+  {
+    "id": "2",
+    "name": "Downward-Facing Dog",
+    "description": [
+      "1. Start on your hands and knees in a tabletop position.",
+      "2. Tuck your toes and lift your hips up and back, straightening your legs.",
+      "3. Press firmly through your hands, spreading your fingers wide.",
+      "4. Keep your head between your arms, in line with your spine.",
+      "5. Press your heels toward the floor while keeping your knees slightly bent if needed."
+    ],
+    "imagePath": "assets/images/downward-facingdog.png",
+    "audioPath": "assets/audio/downward-facingdog.mp3",
+    "duration": 45
+  },
+  {
+    "id": "3",
+    "name": "Warrior I",
+    "description": [
+      "1. Start in a standing position at the top of your mat.",
+      "2. Step one foot back about 3-4 feet, keeping your feet hip-width apart.",
+      "3. Bend your front knee to a 90-degree angle, keeping it directly above your ankle.",
+      "4. Square your hips toward the front of the mat.",
+      "5. Raise both arms overhead, keeping your shoulders relaxed away from your ears."
+    ],
+    "imagePath": "assets/images/warrior-1.jpg",
+    "audioPath": "assets/audio/warrior-1.mp3",
+    "duration": 30
+  },
+  {
+    "id": "4",
+    "name": "Tree Pose",
+    "description": [
+      "1. Begin standing tall with your feet together.",
+      "2. Shift your weight onto your left foot.",
+      "3. Place the sole of your right foot on your left inner thigh or calf (avoid the knee).",
+      "4. Bring your hands to prayer position at your heart center.",
+      "5. Focus your gaze on a fixed point in front of you to maintain balance."
+    ],
+    "imagePath": "assets/images/treepose.jpg",
+    "audioPath": "assets/audio/treepose.mp3",
+    "duration": 30
+  },
+  {
+    "id": "5",
+    "name": "Cat-Cow Pose",
+    "description": [
+      "1. Come to all fours. Hands below shoulders, knees under hips. Feel the earth beneath you — steady, quiet, alive.",
+      "2. Inhale… arch your spine, lift your heart. Let your chest open like sunlight breaking through leaves.",
+      "3. Exhale, round spine, tuck chin and tailbone (Cat).",
+      "4. Flow between poses with breath."
+    ],
+    "audioPath": "assets/audio/cat_cow.mp3",
+    "imagePath": "assets/images/cat_cow.jpg",
+    "duration": 60
+  },
+  {
+    "id": "6",
+    "name": "Corpse Pose",
+    "description": [
+      "1. Lie flat on your back with your legs extended and arms by your sides, palms facing up.",
+      "2. Allow your feet to fall open naturally.",
+      "3. Close your eyes and relax your entire body into the floor.",
+      "4. Breathe naturally and let go of any tension.",
+      "5. Stay in this position for several minutes, allowing for complete relaxation."
+    ],
+    "imagePath": "assets/images/corpse-pose.jpg",
+    "audioPath": "assets/audio/corpse_pose.mp3",
+    "duration": 60
+  }
+]
